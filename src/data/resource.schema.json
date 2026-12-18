@@ -1,0 +1,65 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "Campus Compass resources",
+  "type": "array",
+  "items": {
+    "type": "object",
+    "additionalProperties": false,
+    "required": ["id", "school_id", "title", "category", "summary", "who", "cost_note", "timing_note", "action_steps", "risk_level", "status", "audience", "sources", "windows", "review_due", "tags"],
+    "properties": {
+      "id": { "type": "string", "pattern": "^[a-z0-9-]+$" },
+      "school_id": { "type": "string" },
+      "title": { "type": "string", "minLength": 3 },
+      "category": { "enum": ["academics", "research", "career", "support", "dates"] },
+      "summary": { "type": "string", "minLength": 20 },
+      "who": { "type": "string", "minLength": 3 },
+      "cost_note": { "type": "string", "minLength": 3 },
+      "timing_note": { "type": "string", "minLength": 3 },
+      "action_steps": { "type": "array", "minItems": 1, "maxItems": 3, "items": { "type": "string" } },
+      "risk_level": { "enum": ["low", "medium", "high"] },
+      "status": { "enum": ["draft", "reviewed", "published", "expired", "archived"] },
+      "audience": {
+        "type": "object",
+        "additionalProperties": false,
+        "required": ["majors", "stages", "goals"],
+        "properties": {
+          "majors": { "type": "array", "minItems": 1, "items": { "type": "string" } },
+          "stages": { "type": "array", "minItems": 1, "items": { "enum": ["*", "incoming", "first-year", "second-year", "upper-year", "transfer"] } },
+          "goals": { "type": "array", "items": { "enum": ["research", "flexibility", "career", "support"] } }
+        }
+      },
+      "sources": {
+        "type": "array",
+        "minItems": 1,
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["url", "publisher", "checked_at"],
+          "properties": {
+            "url": { "type": "string", "pattern": "^https://" },
+            "publisher": { "type": "string" },
+            "checked_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" }
+          }
+        }
+      },
+      "windows": {
+        "type": "array",
+        "items": {
+          "type": "object",
+          "additionalProperties": false,
+          "required": ["id", "label", "start_at", "date_precision", "verified"],
+          "properties": {
+            "id": { "type": "string" },
+            "label": { "type": "string" },
+            "start_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "end_at": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+            "date_precision": { "enum": ["day", "month", "term"] },
+            "verified": { "type": "boolean" }
+          }
+        }
+      },
+      "review_due": { "type": "string", "pattern": "^\\d{4}-\\d{2}-\\d{2}$" },
+      "tags": { "type": "array", "items": { "type": "string" } }
+    }
+  }
+}

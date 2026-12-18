@@ -1,0 +1,1215 @@
+[
+  {
+    "id": "netmath",
+    "school_id": "uiuc",
+    "title": "NetMath self-paced math courses",
+    "category": "academics",
+    "summary": "Self-paced online math courses run by the Math Department. Academic-year sections run 16 weeks with open enrollment; summer sections run 8 weeks. Credit appears on your transcript under the matching on-campus course.",
+    "who": "Current UIUC students who meet the course prerequisites and get college approval. Your college decides whether a course fits your degree, so check with your advisor before you plan around it.",
+    "cost_note": "Academic-year (16-week) sections are billed separately from UIUC tuition and most financial aid does not apply. Summer sections are covered by UIUC summer tuition. Check the official tuition page for current rates.",
+    "timing_note": "Academic-year sections have open enrollment, but registration needs college approval and cleared account holds, so start early. International students: ask ISSS how an online course counts toward your full-time load before registering.",
+    "action_steps": [
+      "Read the NetMath page for current UIUC students to see which courses are offered.",
+      "Ask your academic advisor whether the course counts for your degree and fits your plan.",
+      "Check tuition, financial-aid rules and the registration calendar before you submit the registration form."
+    ],
+    "risk_level": "high",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "math",
+        "stats",
+        "cs",
+        "engineering",
+        "sciences"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://netmath.illinois.edu/student-services/current-uiuc-students",
+        "publisher": "NetMath, Dept. of Mathematics",
+        "checked_at": "2026-12-18"
+      },
+      {
+        "url": "https://netmath.illinois.edu/tuition/tuition",
+        "publisher": "NetMath, Dept. of Mathematics",
+        "checked_at": "2026-12-17"
+      },
+      {
+        "url": "https://netmath.illinois.edu/register/registration-calendar",
+        "publisher": "NetMath, Dept. of Mathematics",
+        "checked_at": "2026-12-17"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "online",
+      "self-paced",
+      "math",
+      "summer"
+    ]
+  },
+  {
+    "id": "proficiency-exams",
+    "school_id": "uiuc",
+    "title": "Proficiency exams (earn credit by exam)",
+    "category": "academics",
+    "summary": "Several departments, including Math, Computer Science, Chemistry, Physics, Economics and many languages, offer proficiency exams. Passing one can give you credit for a course you already know.",
+    "who": "Students who already know the material of an intro course. Policies differ by department and you can usually attempt each exam only once.",
+    "cost_note": "Check the department's page; this guide has not confirmed any fees.",
+    "timing_note": "Exams are usually offered at the start of each fall and spring semester. Check each department's page for the exact dates.",
+    "action_steps": [
+      "Look up whether your intro courses have a proficiency exam on the CITL list.",
+      "Open the department's own page for dates, format and how to register.",
+      "Ask your advisor how the credit would count for your degree before you take it."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "incoming",
+        "first-year",
+        "transfer"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://citl.illinois.edu/subjects-proficiency-exams",
+        "publisher": "Center for Innovation in Teaching & Learning (CITL)",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "credit",
+      "placement",
+      "exam"
+    ]
+  },
+  {
+    "id": "course-explorer",
+    "school_id": "uiuc",
+    "title": "Course Explorer",
+    "category": "academics",
+    "summary": "The official, public class schedule. Search every course by term and see sections, times, prerequisites and General Education categories.",
+    "who": "Everyone. No login needed.",
+    "cost_note": "Free.",
+    "timing_note": "Schedules for upcoming terms are posted before registration opens. Browse before your registration time so you have backups ready.",
+    "action_steps": [
+      "Open Course Explorer and pick the upcoming term.",
+      "Search your required courses and note two or three backup sections.",
+      "Bring your list to your advisor meeting."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://courses.illinois.edu/",
+        "publisher": "University of Illinois",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "schedule",
+      "registration",
+      "courses"
+    ]
+  },
+  {
+    "id": "degree-audit",
+    "school_id": "uiuc",
+    "title": "Degree audit (DARS)",
+    "category": "academics",
+    "summary": "An unofficial report of what you have completed and what you still need for your degree. You can also run a 'what if' audit for another major or a second degree.",
+    "who": "Current students, using your NetID login. It is unofficial and does not replace an advisor.",
+    "cost_note": "Free.",
+    "timing_note": "Run one before each registration period. It uses day-old data, and transfer or study-abroad credit may be incomplete.",
+    "action_steps": [
+      "Log in to the Degree Audit System and choose 'Run Declared Programs'.",
+      "Check that the catalog year is correct, since a wrong year gives a wrong audit.",
+      "Bring anything that looks wrong to your advisor."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "first-year",
+        "second-year",
+        "upper-year",
+        "transfer"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.registrar.illinois.edu/academic-records/dars-audit/",
+        "publisher": "Office of the Registrar",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "degree",
+      "planning",
+      "requirements"
+    ]
+  },
+  {
+    "id": "find-your-advisor",
+    "school_id": "uiuc",
+    "title": "Find your academic advisor",
+    "category": "academics",
+    "summary": "Advising@Illinois lists every college's advising team. Pick your current or intended major to see who advises you and how to reach them.",
+    "who": "All undergraduates, including undeclared students in the Division of Exploratory Studies.",
+    "cost_note": "Free.",
+    "timing_note": "Book before your registration time. Advisors get busy right before registration opens.",
+    "action_steps": [
+      "Open Advising@Illinois and choose your college and major.",
+      "Write down your advisor's booking method and contact.",
+      "Prepare two or three questions, for example from your degree audit or this guide."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": []
+    },
+    "sources": [
+      {
+        "url": "https://advising.illinois.edu/",
+        "publisher": "Advising@Illinois",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "advising",
+      "planning"
+    ]
+  },
+  {
+    "id": "math-advising",
+    "school_id": "uiuc",
+    "title": "Mathematics undergraduate advising",
+    "category": "academics",
+    "summary": "The Math Undergraduate Office advises math majors on courses, requirements and plans. Appointments are booked online; the office does not take walk-ins.",
+    "who": "Math majors. Include your name and NetID or UIN when you email.",
+    "cost_note": "Free.",
+    "timing_note": "Book ahead of registration. The office closes early the business day before a campus holiday.",
+    "action_steps": [
+      "Open the Math advising page and use 'Schedule an Appointment'.",
+      "Or email mathadvising@illinois.edu with your name and NetID.",
+      "Check the Mathematics Student Handbook for common questions first."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "math"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://math.illinois.edu/academics/undergraduate-program/undergraduate-advising",
+        "publisher": "Department of Mathematics",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "advising",
+      "math"
+    ]
+  },
+  {
+    "id": "cs-express-advising",
+    "school_id": "uiuc",
+    "title": "Siebel School express advising (drop-in)",
+    "category": "academics",
+    "summary": "Quick drop-in advising from the Siebel School of Computing and Data Science, online through a queue or in person at Siebel Center room 1210. CS majors also have a dedicated advisor.",
+    "who": "The drop-in service is open to all students. CS-specific questions get the most value.",
+    "cost_note": "Free.",
+    "timing_note": "Drop-in hours change each term and are posted on the queue page.",
+    "action_steps": [
+      "Check this term's drop-in hours on the advising page.",
+      "Join the online queue, or go to Siebel Center room 1210.",
+      "For longer questions, email undergrad@siebelschool.illinois.edu."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "cs",
+        "stats",
+        "math"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "flexibility",
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://siebelschool.illinois.edu/academics/undergraduate/undergraduate-advising",
+        "publisher": "Siebel School of Computing and Data Science",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "advising",
+      "cs",
+      "drop-in"
+    ]
+  },
+  {
+    "id": "tutoring-directory",
+    "school_id": "uiuc",
+    "title": "Campus tutoring directory",
+    "category": "academics",
+    "summary": "One page listing free tutoring across campus, including the Chemistry Learning Center, Economics tutoring, the Jeffries Center, the Speaking Center and more.",
+    "who": "Most services are free for enrolled students; some are limited to specific courses or colleges.",
+    "cost_note": "Most listed services are free. Check each service's page.",
+    "timing_note": "Use it early in the semester, before the first exams, not the night before.",
+    "action_steps": [
+      "Open the tutoring directory and find the service for your hardest course.",
+      "Note its hours and whether you need to book.",
+      "Go once in the first three weeks of the semester."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://explore.illinois.edu/tutoring-resources/",
+        "publisher": "Division of Exploratory Studies",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "tutoring",
+      "free",
+      "study"
+    ]
+  },
+  {
+    "id": "care-engineering",
+    "school_id": "uiuc",
+    "title": "CARE tutoring for engineering courses",
+    "category": "academics",
+    "summary": "The Grainger College of Engineering's Center for Academic Resources in Engineering offers tutoring, workshops and study groups for engineering and core math and science courses.",
+    "who": "Engineering students, and students taking the courses CARE supports.",
+    "cost_note": "Check the CARE site.",
+    "timing_note": "Hours are posted each semester.",
+    "action_steps": [
+      "Open the CARE site and check which courses are supported this term.",
+      "Find drop-in hours for your course.",
+      "Bring a specific problem you are stuck on."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "engineering",
+        "cs"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://explore.illinois.edu/tutoring-resources/",
+        "publisher": "Division of Exploratory Studies",
+        "checked_at": "2026-12-18"
+      },
+      {
+        "url": "https://care.grainger.illinois.edu/",
+        "publisher": "Grainger College of Engineering",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "tutoring",
+      "engineering"
+    ]
+  },
+  {
+    "id": "writers-workshop",
+    "school_id": "uiuc",
+    "title": "Writers Workshop",
+    "category": "academics",
+    "summary": "Free help with any writing: essays, lab reports, personal statements, resumes and cover letters. Choose an in-person or video 50-minute session, written feedback, or a short drop-in.",
+    "who": "All UIUC students, at any stage of writing.",
+    "cost_note": "Free.",
+    "timing_note": "Book a few days before your deadline. Drop-ins are not available in summer.",
+    "action_steps": [
+      "Book an appointment on the Writers Workshop site, or use a drop-in.",
+      "Bring the assignment prompt and your draft.",
+      "Ask about one or two specific concerns."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support",
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://writersworkshop.illinois.edu/",
+        "publisher": "Center for Writing Studies",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "writing",
+      "free"
+    ]
+  },
+  {
+    "id": "spring-2027-deadlines",
+    "school_id": "uiuc",
+    "title": "Spring 2027 add / drop deadlines",
+    "category": "dates",
+    "summary": "Key full-term (POT 1) undergraduate dates for Spring 2027. Half-semester (8-week) classes have different deadlines.",
+    "who": "All undergraduates taking full-term Spring 2027 classes.",
+    "cost_note": "Dropping after certain dates can affect tuition refunds and your transcript. Check the Registrar's page.",
+    "timing_note": "First day Jan 19. Last day to add Feb 1. Last day to drop without a W, or to request credit/no credit, Mar 12. All deadlines 11:59 PM Central.",
+    "action_steps": [
+      "Add these dates to your calendar.",
+      "Before Feb 1, make sure your schedule is final.",
+      "If a class is going badly, talk to your advisor well before Mar 12."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.registrar.illinois.edu/ug-reg-dlines-sp27/",
+        "publisher": "Office of the Registrar",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [
+      {
+        "id": "sp27-first-day",
+        "label": "Spring 2027 first day of classes",
+        "start_at": "2027-01-19",
+        "date_precision": "day",
+        "verified": true
+      },
+      {
+        "id": "sp27-last-add",
+        "label": "Spring 2027 last day to add a class (11:59 PM)",
+        "start_at": "2027-02-01",
+        "date_precision": "day",
+        "verified": true
+      },
+      {
+        "id": "sp27-drop-no-w",
+        "label": "Spring 2027 last day to drop without a W / request credit-no credit (11:59 PM)",
+        "start_at": "2027-03-12",
+        "date_precision": "day",
+        "verified": true
+      },
+      {
+        "id": "sp27-finals",
+        "label": "Spring 2027 final exams",
+        "start_at": "2027-05-07",
+        "end_at": "2027-05-13",
+        "date_precision": "day",
+        "verified": true
+      }
+    ],
+    "review_due": "2027-01-18",
+    "tags": [
+      "deadline",
+      "registration",
+      "calendar"
+    ]
+  },
+  {
+    "id": "registration-time-tickets",
+    "school_id": "uiuc",
+    "title": "How registration time tickets work",
+    "category": "dates",
+    "summary": "Undergraduates register in windows by class standing: seniors first, freshmen last. Within each group, students with more credit hours go earlier. Registration happens in Student Self-Service.",
+    "who": "All undergraduates. Questions about your assigned time go to registration@illinois.edu.",
+    "cost_note": "Free. Account holds can block registration, so clear them early.",
+    "timing_note": "For Spring 2027, time tickets became viewable Oct 26 and freshmen registered Nov 18. The Registrar posts the next term's times in advance; check back before the fall 2027 cycle.",
+    "action_steps": [
+      "Check for account holds in Student Self-Service well before your time.",
+      "Prepare your course list and backups in Course Explorer.",
+      "Register as soon as your window opens."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "incoming",
+        "first-year",
+        "transfer"
+      ],
+      "goals": [
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.registrar.illinois.edu/registration/registration-process/online-registration/spring-2027-registration-times/",
+        "publisher": "Office of the Registrar",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "registration",
+      "timing"
+    ]
+  },
+  {
+    "id": "research-get-started",
+    "school_id": "uiuc",
+    "title": "Start undergraduate research",
+    "category": "research",
+    "summary": "The Office of Undergraduate Research has a step-by-step guide: decide your interests, find mentors, write a short personalized email, and prepare for the interview. First-years are welcome.",
+    "who": "Any undergraduate, in any major. No experience needed to start learning.",
+    "cost_note": "Free. The office also lists funding such as research support grants and conference travel grants.",
+    "timing_note": "Start exploring in your first year. Talk with your advisor about how much time you can commit each semester.",
+    "action_steps": [
+      "Read the 'How to get started' guide and list two or three topics you like.",
+      "Attend a Getting Started in Undergraduate Research workshop, or book a chat with a research ambassador.",
+      "Find two possible mentors and email one of them (under about 300 words)."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "research"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://undergradresearch.illinois.edu/resources/how-to-get-started/",
+        "publisher": "Office of Undergraduate Research",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "research",
+      "mentor",
+      "workshop"
+    ]
+  },
+  {
+    "id": "research-apprenticeship",
+    "school_id": "uiuc",
+    "title": "Research programs for early undergraduates",
+    "category": "research",
+    "summary": "The Office of Undergraduate Research runs structured programs, including the Undergraduate Research Apprenticeship Program (URAP) and a First-Gen Scholars Research Program, plus Research Week and a showcase.",
+    "who": "Eligibility differs by program. Check each program's page.",
+    "cost_note": "Check each program's page.",
+    "timing_note": "Application periods differ by program; this guide has not verified current deadlines.",
+    "action_steps": [
+      "Open the Office of Undergraduate Research site and read the program list.",
+      "Note eligibility and application timing for one program that fits you.",
+      "Email ugresearch@illinois.edu if you are unsure which fits."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "first-year",
+        "second-year",
+        "transfer"
+      ],
+      "goals": [
+        "research"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://undergradresearch.illinois.edu/resources/how-to-get-started/",
+        "publisher": "Office of Undergraduate Research",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "research",
+      "program",
+      "first-gen"
+    ]
+  },
+  {
+    "id": "summer-research",
+    "school_id": "uiuc",
+    "title": "Summer research opportunities list",
+    "category": "research",
+    "summary": "A curated list of summer research programs, on and off campus, maintained by the Office of Undergraduate Research.",
+    "who": "Undergraduates. Each program sets its own eligibility; some are limited by citizenship or year.",
+    "cost_note": "Many summer programs are paid. Check each listing.",
+    "timing_note": "Many summer programs take applications in winter and early spring. Look at the list now, not in April.",
+    "action_steps": [
+      "Open the summer research list.",
+      "Save two or three programs and note their deadlines from the program sites.",
+      "Ask a professor or advisor early if you need a recommendation letter."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "first-year",
+        "second-year",
+        "upper-year"
+      ],
+      "goals": [
+        "research",
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://undergradresearch.illinois.edu/resources/how-to-get-started/",
+        "publisher": "Office of Undergraduate Research",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "research",
+      "summer",
+      "paid"
+    ]
+  },
+  {
+    "id": "illinois-math-lab",
+    "school_id": "uiuc",
+    "title": "Illinois Mathematics Lab (IML)",
+    "category": "research",
+    "summary": "The Math Department's undergraduate research lab (formerly the Illinois Geometry Lab). Students work in teams with faculty and graduate students on real research projects each semester.",
+    "who": "Aimed at math majors. Check the IML site for current eligibility.",
+    "cost_note": "Check the IML site.",
+    "timing_note": "Projects are posted each semester. This guide has not verified current application dates.",
+    "action_steps": [
+      "Open the IML site and read past project descriptions.",
+      "Check when the next round of projects is posted.",
+      "Ask your math advisor or a professor whether you are ready to apply."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "math",
+        "stats"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "research"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://math.illinois.edu/news/2023-11-30t160000/illinois-geometry-lab-now-illinois-mathematics-lab",
+        "publisher": "Department of Mathematics",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "research",
+      "math",
+      "team"
+    ]
+  },
+  {
+    "id": "stats-student-groups",
+    "school_id": "uiuc",
+    "title": "Statistics and data science student groups",
+    "category": "research",
+    "summary": "The Statistics Department lists student groups such as the Illinois Data Science Club, Sports Analytics Society, StatCom (statistical consulting for the community) and Women in Data Science. Several run hands-on projects open to all majors.",
+    "who": "Most groups are open to all majors and experience levels.",
+    "cost_note": "Check each group.",
+    "timing_note": "Groups recruit most at the start of each semester.",
+    "action_steps": [
+      "Open the Statistics student groups page.",
+      "Pick one group with projects that interest you.",
+      "Go to one meeting in the first weeks of the semester."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "stats",
+        "math",
+        "cs"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "research",
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://stat.illinois.edu/academics/student-groups",
+        "publisher": "Department of Statistics",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "clubs",
+      "data science",
+      "projects"
+    ]
+  },
+  {
+    "id": "career-coaching",
+    "school_id": "uiuc",
+    "title": "Career coaching appointments",
+    "category": "career",
+    "summary": "A free 30-minute one-on-one with a Career Coach. Topics include choosing a major, finding internships, resumes, graduate school and job search. No preparation required. Short drop-in chats are also available.",
+    "who": "Current undergraduate and graduate students in on-campus degree programs.",
+    "cost_note": "Free.",
+    "timing_note": "Book through Handshake. Going in your first year helps you plan internships early.",
+    "action_steps": [
+      "Log in to Handshake and book a Career Coaching appointment.",
+      "Or use Career Drop-in Advising for a 10–15 minute chat.",
+      "Bring one question, for example 'What should a first-year do this semester?'"
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://careercenter.illinois.edu/services/careercoaching",
+        "publisher": "The Career Center",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "career",
+      "coaching",
+      "handshake"
+    ]
+  },
+  {
+    "id": "resume-reviews",
+    "school_id": "uiuc",
+    "title": "Resume and cover letter reviews",
+    "category": "career",
+    "summary": "Walk in to the Career Center for a 10–15 minute review by trained student reviewers, or submit online and get written feedback in 3–5 business days.",
+    "who": "Undergraduates.",
+    "cost_note": "Free.",
+    "timing_note": "In-person drop-ins pause Dec 10, 2026 to Jan 18, 2027. Online reviews take longer during busy periods. Bring a printed copy or a laptop, not a phone.",
+    "action_steps": [
+      "Draft a one-page resume (the Writers Workshop can help too).",
+      "Walk in to 715 S. Wright St. during drop-in hours, or submit online.",
+      "Update your resume and upload it to Handshake."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://careercenter.illinois.edu/services/resumecoverletterreviews",
+        "publisher": "The Career Center",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "resume",
+      "career",
+      "drop-in"
+    ]
+  },
+  {
+    "id": "campus-jobs",
+    "school_id": "uiuc",
+    "title": "Finding on-campus jobs",
+    "category": "career",
+    "summary": "Student jobs are posted on Handshake, the Financial Aid virtual job board, the Research Park job board and department job pages (Housing, Library, Technology Services, Campus Rec). Many are filled by word of mouth.",
+    "who": "Students. Some jobs need federal work-study eligibility; international students must confirm work rules with ISSS before accepting any job.",
+    "cost_note": "Paid positions.",
+    "timing_note": "Many departments hire at the start of each semester.",
+    "action_steps": [
+      "Search Handshake and the Financial Aid job board.",
+      "Check job pages of departments that hire many students.",
+      "International students: confirm with ISSS before accepting a job."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "career",
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://careercenter.illinois.edu/campusjobs",
+        "publisher": "The Career Center",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "jobs",
+      "part-time",
+      "handshake"
+    ]
+  },
+  {
+    "id": "student-orgs",
+    "school_id": "uiuc",
+    "title": "Registered student organizations (RSO directory)",
+    "category": "support",
+    "summary": "UIUC has more than 1,000 registered student organizations: academic, cultural, professional, hobby and service. The online directory lets you search by interest.",
+    "who": "All students.",
+    "cost_note": "Most groups are free to join; some charge dues.",
+    "timing_note": "Groups recruit at the start of each semester; Quad Day in the fall is a big recruiting event.",
+    "action_steps": [
+      "Search the RSO directory for one academic and one fun interest.",
+      "Join their mailing lists or social pages.",
+      "Attend one meeting in the first month."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "incoming",
+        "first-year",
+        "transfer"
+      ],
+      "goals": [
+        "support",
+        "career"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://careercenter.illinois.edu/campusinvolvement",
+        "publisher": "The Career Center",
+        "checked_at": "2026-12-18"
+      },
+      {
+        "url": "https://illinois.collegiatelink.net/organizations",
+        "publisher": "Illini Union Office of Registered Organizations",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "clubs",
+      "community"
+    ]
+  },
+  {
+    "id": "counseling-center",
+    "school_id": "uiuc",
+    "title": "Counseling Center",
+    "category": "support",
+    "summary": "Individual and group counseling, workshops on test anxiety, time management and perfectionism, and referrals. Free for students who paid the health fee.",
+    "who": "Enrolled students who have paid the health fee.",
+    "cost_note": "Free for students who paid the health fee, per the Dean of Students office.",
+    "timing_note": "You do not need to be in crisis to go. In an emergency, see the Counseling Center's 24-hour contacts page or call 911.",
+    "action_steps": [
+      "Open the Counseling Center's 'Make an appointment' page.",
+      "Save the 24-hour contacts page in your phone.",
+      "Try one workshop, for example on time management."
+    ],
+    "risk_level": "high",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://counselingcenter.illinois.edu/",
+        "publisher": "Counseling Center",
+        "checked_at": "2026-12-18"
+      },
+      {
+        "url": "https://odos.illinois.edu/resources/students",
+        "publisher": "Office of the Dean of Students",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "mental health",
+      "wellbeing",
+      "free"
+    ]
+  },
+  {
+    "id": "dean-of-students",
+    "school_id": "uiuc",
+    "title": "Dean of Students: help when life gets hard",
+    "category": "support",
+    "summary": "The Office of the Dean of Students lists support for when something goes wrong: the Connie Frank CARE Center, absence letters for professors, options if you cannot finish the semester, student legal services and conflict resolution.",
+    "who": "All students.",
+    "cost_note": "Free.",
+    "timing_note": "Reach out early. The CARE Center can be reached at 217-333-0050, 8:30 am to 5:00 pm.",
+    "action_steps": [
+      "Read the Dean of Students student resources page once, before you need it.",
+      "Learn how absence letters work.",
+      "If you are struggling, contact the CARE Center."
+    ],
+    "risk_level": "high",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://odos.illinois.edu/resources/students",
+        "publisher": "Office of the Dean of Students",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "support",
+      "emergency",
+      "absence"
+    ]
+  },
+  {
+    "id": "food-resources",
+    "school_id": "uiuc",
+    "title": "Free food resources",
+    "category": "support",
+    "summary": "Free meal boxes (Everybody Eats), the LAS Undercover Food Pantry in Lincoln Hall, the Food Assistance and Wellbeing Program at the ARC, meal vouchers, and many community pantries.",
+    "who": "Enrolled UIUC students; most campus options ask no questions.",
+    "cost_note": "Free.",
+    "timing_note": "Hours differ by location and are listed on the Dean of Students food resources page.",
+    "action_steps": [
+      "Open the food resources page and find the nearest option.",
+      "Check its hours.",
+      "Ask the CARE Center about a free, confidential benefits screener."
+    ],
+    "risk_level": "medium",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://odos.illinois.edu/resources/students/food-resources",
+        "publisher": "Office of the Dean of Students",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "food",
+      "basic needs",
+      "free"
+    ]
+  },
+  {
+    "id": "isss-course-load",
+    "school_id": "uiuc",
+    "title": "International students: full course of study",
+    "category": "support",
+    "summary": "F-1 and J-1 students must usually be enrolled full-time, and only a limited number of online credits count toward that. ISSS must approve any reduced course load before you drop below full-time.",
+    "who": "F-1 and J-1 students. This guide does not give immigration advice; ISSS is the authority.",
+    "cost_note": "Not applicable.",
+    "timing_note": "Ask ISSS before you drop a class, take an online course such as NetMath, or reduce your load.",
+    "action_steps": [
+      "Read the ISSS full course of study page.",
+      "Before changing your schedule, contact ISSS (isss@illinois.edu).",
+      "Also check your college's own course-load rules."
+    ],
+    "risk_level": "high",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support",
+        "flexibility"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://isss.illinois.edu/students/f1j1-nonimmstatus/full-course-of-study/",
+        "publisher": "International Student and Scholar Services (ISSS)",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "international",
+      "visa",
+      "course load"
+    ]
+  },
+  {
+    "id": "library-help",
+    "school_id": "uiuc",
+    "title": "Library research help and study rooms",
+    "category": "support",
+    "summary": "The University Library offers Ask a Librarian chat, subject specialists for research projects, a study space directory and bookable study rooms.",
+    "who": "All students.",
+    "cost_note": "Free.",
+    "timing_note": "Book study rooms ahead during midterms and finals.",
+    "action_steps": [
+      "Bookmark Ask a Librarian for your next research paper.",
+      "Find a quiet study space you like in the directory.",
+      "Book a group study room before exam weeks."
+    ],
+    "risk_level": "low",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support",
+        "research"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.library.illinois.edu/",
+        "publisher": "University Library",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-03-18",
+    "tags": [
+      "library",
+      "study",
+      "research"
+    ]
+  },
+  {
+    "id": "scholarships",
+    "school_id": "uiuc",
+    "title": "Scholarships through Student Financial Aid",
+    "category": "support",
+    "summary": "The Office of Student Financial Aid lists university, departmental and outside scholarships. Many departmental awards are separate from your admission scholarship.",
+    "who": "Eligibility differs by scholarship; some require a FAFSA.",
+    "cost_note": "Financial aid rules are complex. Confirm details with the Office of Student Financial Aid.",
+    "timing_note": "This guide has not verified current deadlines. Check each scholarship's page.",
+    "action_steps": [
+      "Read the University of Illinois Scholarships and Outside Scholarships pages.",
+      "Ask your department's advising office about departmental awards.",
+      "Contact the Office of Student Financial Aid with questions."
+    ],
+    "risk_level": "high",
+    "status": "published",
+    "audience": {
+      "majors": [
+        "*"
+      ],
+      "stages": [
+        "*"
+      ],
+      "goals": [
+        "support"
+      ]
+    },
+    "sources": [
+      {
+        "url": "https://www.osfa.illinois.edu/types-of-aid/scholarships/merit-based-scholarships/",
+        "publisher": "Office of Student Financial Aid",
+        "checked_at": "2026-12-18"
+      }
+    ],
+    "windows": [],
+    "review_due": "2027-01-18",
+    "tags": [
+      "money",
+      "scholarship",
+      "financial aid"
+    ]
+  }
+]
