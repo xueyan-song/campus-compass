@@ -4,14 +4,14 @@
     "school_id": "uiuc",
     "title": "NetMath self-paced math courses",
     "category": "academics",
-    "summary": "Self-paced online math courses run by the Math Department. Academic-year sections run 16 weeks with open enrollment; summer sections run 8 weeks. Credit appears on your transcript under the matching on-campus course.",
-    "who": "Current UIUC students who meet the course prerequisites and get college approval. Your college decides whether a course fits your degree, so check with your advisor before you plan around it.",
-    "cost_note": "Academic-year (16-week) sections are billed separately from UIUC tuition and most financial aid does not apply. Summer sections are covered by UIUC summer tuition. Check the official tuition page for current rates.",
-    "timing_note": "Academic-year sections have open enrollment, but registration needs college approval and cleared account holds, so start early. International students: ask ISSS how an online course counts toward your full-time load before registering.",
+    "summary": "NetMath offers self-paced online math courses that UIUC students can take for credit. Whether a course fits your degree, what it costs and how financial aid applies are set by the university, so check the official page and your advisor.",
+    "who": "Depends on the course and your college. Confirm with your academic advisor.",
+    "cost_note": "Not covered here. See the official page and ask the office directly.",
+    "timing_note": "See the official NetMath registration calendar.",
     "action_steps": [
-      "Read the NetMath page for current UIUC students to see which courses are offered.",
-      "Ask your academic advisor whether the course counts for your degree and fits your plan.",
-      "Check tuition, financial-aid rules and the registration calendar before you submit the registration form."
+      "Read the NetMath page for current UIUC students.",
+      "Ask your academic advisor whether a course fits your degree plan.",
+      "International students: ask ISSS before registering for any online course."
     ],
     "risk_level": "high",
     "status": "published",
@@ -958,14 +958,13 @@
     "school_id": "uiuc",
     "title": "Counseling Center",
     "category": "support",
-    "summary": "Individual and group counseling, workshops on test anxiety, time management and perfectionism, and referrals. Free for students who paid the health fee.",
-    "who": "Enrolled students who have paid the health fee.",
-    "cost_note": "Free for students who paid the health fee, per the Dean of Students office.",
-    "timing_note": "You do not need to be in crisis to go. In an emergency, see the Counseling Center's 24-hour contacts page or call 911.",
+    "summary": "The Counseling Center is the university's office for student mental health support, including counseling, groups and workshops.",
+    "who": "Enrolled students. See the official page for eligibility.",
+    "cost_note": "Not covered here. See the official page and ask the office directly.",
+    "timing_note": "In an emergency, call 911 or see the Counseling Center's 24-hour contacts page.",
     "action_steps": [
-      "Open the Counseling Center's 'Make an appointment' page.",
-      "Save the 24-hour contacts page in your phone.",
-      "Try one workshop, for example on time management."
+      "Open the Counseling Center's official site and read how to make an appointment.",
+      "Save the 24-hour contacts page in your phone."
     ],
     "risk_level": "high",
     "status": "published",
@@ -985,11 +984,6 @@
         "url": "https://counselingcenter.illinois.edu/",
         "publisher": "Counseling Center",
         "checked_at": "2026-12-18"
-      },
-      {
-        "url": "https://odos.illinois.edu/resources/students",
-        "publisher": "Office of the Dean of Students",
-        "checked_at": "2026-12-18"
       }
     ],
     "windows": [],
@@ -1005,14 +999,13 @@
     "school_id": "uiuc",
     "title": "Dean of Students: help when life gets hard",
     "category": "support",
-    "summary": "The Office of the Dean of Students lists support for when something goes wrong: the Connie Frank CARE Center, absence letters for professors, options if you cannot finish the semester, student legal services and conflict resolution.",
+    "summary": "The Office of the Dean of Students lists where to get help when something goes wrong, such as the Connie Frank CARE Center, absence letters and student legal services.",
     "who": "All students.",
-    "cost_note": "Free.",
-    "timing_note": "Reach out early. The CARE Center can be reached at 217-333-0050, 8:30 am to 5:00 pm.",
+    "cost_note": "Not covered here. See the official page and ask the office directly.",
+    "timing_note": "Reach out early rather than waiting until a problem grows.",
     "action_steps": [
       "Read the Dean of Students student resources page once, before you need it.",
-      "Learn how absence letters work.",
-      "If you are struggling, contact the CARE Center."
+      "If you are struggling, contact the office listed there."
     ],
     "risk_level": "high",
     "status": "published",
@@ -1089,14 +1082,13 @@
     "school_id": "uiuc",
     "title": "International students: full course of study",
     "category": "support",
-    "summary": "F-1 and J-1 students must usually be enrolled full-time, and only a limited number of online credits count toward that. ISSS must approve any reduced course load before you drop below full-time.",
-    "who": "F-1 and J-1 students. This guide does not give immigration advice; ISSS is the authority.",
+    "summary": "ISSS (International Student and Scholar Services) is the official office for F-1 and J-1 rules, including how many credits you need each term and how online courses count.",
+    "who": "F-1 and J-1 students. This guide does not give immigration advice.",
     "cost_note": "Not applicable.",
-    "timing_note": "Ask ISSS before you drop a class, take an online course such as NetMath, or reduce your load.",
+    "timing_note": "Contact ISSS before you drop a class, add an online course or change your course load.",
     "action_steps": [
       "Read the ISSS full course of study page.",
-      "Before changing your schedule, contact ISSS (isss@illinois.edu).",
-      "Also check your college's own course-load rules."
+      "Before changing your schedule, contact ISSS (isss@illinois.edu)."
     ],
     "risk_level": "high",
     "status": "published",
@@ -1175,14 +1167,13 @@
     "school_id": "uiuc",
     "title": "Scholarships through Student Financial Aid",
     "category": "support",
-    "summary": "The Office of Student Financial Aid lists university, departmental and outside scholarships. Many departmental awards are separate from your admission scholarship.",
-    "who": "Eligibility differs by scholarship; some require a FAFSA.",
-    "cost_note": "Financial aid rules are complex. Confirm details with the Office of Student Financial Aid.",
-    "timing_note": "This guide has not verified current deadlines. Check each scholarship's page.",
+    "summary": "The Office of Student Financial Aid is the official place for university and outside scholarship information.",
+    "who": "Depends on each scholarship.",
+    "cost_note": "Not covered here. See the official page and ask the office directly.",
+    "timing_note": "Deadlines differ by scholarship. Check the official pages.",
     "action_steps": [
-      "Read the University of Illinois Scholarships and Outside Scholarships pages.",
-      "Ask your department's advising office about departmental awards.",
-      "Contact the Office of Student Financial Aid with questions."
+      "Browse the scholarship pages on the Office of Student Financial Aid site.",
+      "Ask your department's advising office about departmental awards."
     ],
     "risk_level": "high",
     "status": "published",
