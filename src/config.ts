@@ -15,7 +15,7 @@ export const FEEDBACK_EMAIL = '';
  * Example: for https://campuscompass.goatcounter.com use 'campuscompass'.
  * Leave empty to turn analytics off completely.
  */
-export const GOATCOUNTER_CODE = '';
+export const GOATCOUNTER_CODE = 'campuscompassuiuc';
 
 /** Version label shown in the footer. */
 export const APP_VERSION = 'v0.1 pilot';
