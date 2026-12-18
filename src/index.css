@@ -18,6 +18,7 @@
   line-height: 1.55;
   color: var(--ink);
   background: var(--bg);
+  color-scheme: light; /* the design is light-only for v0.1; stops dark-mode browsers from making form text invisible */
 }
 
 * { box-sizing: border-box; }
@@ -159,3 +160,11 @@ input[type='text'], input[type='search'], select {
   .goal-grid { grid-template-columns: 1fr; }
   .topbar nav a { padding: 8px 7px; font-size: 14px; }
 }
+
+/* Form controls don't inherit text color by default; set it explicitly so it is readable in every theme. */
+button, input, select, textarea { color: var(--ink); }
+.btn-primary, .btn-saved, .chip-on, .tab-on { color: #fff; }
+.btn-secondary { color: var(--teal-dark); }
+.btn-ghost { color: var(--navy); }
+.btn-danger { color: var(--danger); }
+.link-btn { color: var(--teal-dark); }
