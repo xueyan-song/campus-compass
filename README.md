@@ -60,11 +60,11 @@ page views, onboarding_start, profile_complete, onboarding_skip, resource_view/<
 save/<id>, mark_complete/<id>, novelty_vote/<id>/<known|new>, useful_vote/<id>/<useful|not-useful>,
 report_issue/<id>/<reason>, calendar_export, return_visit
 
-## 发布到 GitHub Pages（等确认后再做）
+## 网站发布
 
-1. 在 GitHub 建仓库并推送代码
-2. 仓库 Settings → Pages → Source 选 “GitHub Actions”
-3. 之后每次推送到 main，`.github/workflows/deploy.yml` 会自动测试、构建并发布
+- 正式网址：https://campus-compass-uiuc.pages.dev （Cloudflare Pages，连接本仓库 main 分支，构建命令 `npm run build`，输出目录 `dist`）
+- 备用网址：GitHub Pages（`.github/workflows/deploy.yml`）
+- 推送到 main 后两边都会自动更新，一般 1 分钟内生效
 
 ## 目录
 
